@@ -44,8 +44,11 @@
             this.btnAgregar = new System.Windows.Forms.Button();
             this.btnEditar = new System.Windows.Forms.Button();
             this.btnEliminar = new System.Windows.Forms.Button();
+            this.dgvContactos = new System.Windows.Forms.DataGridView();
             this.pCarga.SuspendLayout();
             this.pBotones.SuspendLayout();
+            this.pTabla.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvContactos)).BeginInit();
             this.SuspendLayout();
             // 
             // pCarga
@@ -80,6 +83,7 @@
             // pTabla
             // 
             this.pTabla.BackColor = System.Drawing.SystemColors.ControlDarkDark;
+            this.pTabla.Controls.Add(this.dgvContactos);
             this.pTabla.Location = new System.Drawing.Point(378, 26);
             this.pTabla.Name = "pTabla";
             this.pTabla.Size = new System.Drawing.Size(394, 329);
@@ -89,7 +93,7 @@
             // 
             this.lblNombre.AutoSize = true;
             this.lblNombre.Font = new System.Drawing.Font("Verdana", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNombre.Location = new System.Drawing.Point(17, 24);
+            this.lblNombre.Location = new System.Drawing.Point(7, 22);
             this.lblNombre.Name = "lblNombre";
             this.lblNombre.Size = new System.Drawing.Size(71, 18);
             this.lblNombre.TabIndex = 0;
@@ -99,7 +103,7 @@
             // 
             this.lblApellido.AutoSize = true;
             this.lblApellido.Font = new System.Drawing.Font("Verdana", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblApellido.Location = new System.Drawing.Point(17, 69);
+            this.lblApellido.Location = new System.Drawing.Point(7, 69);
             this.lblApellido.Name = "lblApellido";
             this.lblApellido.Size = new System.Drawing.Size(74, 18);
             this.lblApellido.TabIndex = 1;
@@ -109,7 +113,7 @@
             // 
             this.lblTelefono.AutoSize = true;
             this.lblTelefono.Font = new System.Drawing.Font("Verdana", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTelefono.Location = new System.Drawing.Point(17, 119);
+            this.lblTelefono.Location = new System.Drawing.Point(7, 119);
             this.lblTelefono.Name = "lblTelefono";
             this.lblTelefono.Size = new System.Drawing.Size(77, 18);
             this.lblTelefono.TabIndex = 2;
@@ -119,7 +123,7 @@
             // 
             this.lblCorreo.AutoSize = true;
             this.lblCorreo.Font = new System.Drawing.Font("Verdana", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCorreo.Location = new System.Drawing.Point(17, 168);
+            this.lblCorreo.Location = new System.Drawing.Point(7, 166);
             this.lblCorreo.Name = "lblCorreo";
             this.lblCorreo.Size = new System.Drawing.Size(61, 18);
             this.lblCorreo.TabIndex = 3;
@@ -129,7 +133,7 @@
             // 
             this.lblCategoria.AutoSize = true;
             this.lblCategoria.Font = new System.Drawing.Font("Verdana", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCategoria.Location = new System.Drawing.Point(17, 216);
+            this.lblCategoria.Location = new System.Drawing.Point(7, 213);
             this.lblCategoria.Name = "lblCategoria";
             this.lblCategoria.Size = new System.Drawing.Size(87, 18);
             this.lblCategoria.TabIndex = 4;
@@ -184,10 +188,10 @@
             // 
             // btnAgregar
             // 
-            this.btnAgregar.BackColor = System.Drawing.Color.Green;
+            this.btnAgregar.BackColor = System.Drawing.Color.DarkGreen;
             this.btnAgregar.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btnAgregar.Font = new System.Drawing.Font("Verdana", 9F);
-            this.btnAgregar.Location = new System.Drawing.Point(3, 17);
+            this.btnAgregar.Location = new System.Drawing.Point(4, 17);
             this.btnAgregar.Name = "btnAgregar";
             this.btnAgregar.Size = new System.Drawing.Size(109, 30);
             this.btnAgregar.TabIndex = 0;
@@ -196,7 +200,7 @@
             // 
             // btnEditar
             // 
-            this.btnEditar.BackColor = System.Drawing.Color.Yellow;
+            this.btnEditar.BackColor = System.Drawing.Color.Gold;
             this.btnEditar.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btnEditar.Font = new System.Drawing.Font("Verdana", 9F);
             this.btnEditar.Location = new System.Drawing.Point(118, 17);
@@ -208,7 +212,7 @@
             // 
             // btnEliminar
             // 
-            this.btnEliminar.BackColor = System.Drawing.Color.Red;
+            this.btnEliminar.BackColor = System.Drawing.Color.Brown;
             this.btnEliminar.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btnEliminar.Font = new System.Drawing.Font("Verdana", 9F);
             this.btnEliminar.Location = new System.Drawing.Point(233, 17);
@@ -218,6 +222,14 @@
             this.btnEliminar.Text = "Eliminar";
             this.btnEliminar.UseVisualStyleBackColor = false;
             this.btnEliminar.Click += new System.EventHandler(this.button3_Click);
+            // 
+            // dgvContactos
+            // 
+            this.dgvContactos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvContactos.Location = new System.Drawing.Point(3, 3);
+            this.dgvContactos.Name = "dgvContactos";
+            this.dgvContactos.Size = new System.Drawing.Size(388, 323);
+            this.dgvContactos.TabIndex = 0;
             // 
             // frmGestion
             // 
@@ -236,6 +248,8 @@
             this.pCarga.ResumeLayout(false);
             this.pCarga.PerformLayout();
             this.pBotones.ResumeLayout(false);
+            this.pTabla.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dgvContactos)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -258,5 +272,6 @@
         private System.Windows.Forms.Button btnEliminar;
         private System.Windows.Forms.Button btnEditar;
         private System.Windows.Forms.Button btnAgregar;
+        private System.Windows.Forms.DataGridView dgvContactos;
     }
 }
